@@ -4,6 +4,12 @@ All notable changes to this chart are documented here. Version numbers match [ch
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [v1.1.3]
+
+### Changed
+
+- Bump IMPulse to [v3.8.1](https://github.com/eslupmi/impulse/releases/tag/v3.8.1) (`appVersion` and Artifact Hub image annotation).
+
 ## [v1.1.2]
 
 ### Changed
